@@ -9,7 +9,7 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@babel/cli": "^7.25.6",
+    "@babel/cli": "^8.1.5",
     "@babel/core": "^7.23.2",
     "@babel/preset-env": "^7.25.4"
   },
